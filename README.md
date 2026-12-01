@@ -17,3 +17,6 @@ PubChem https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest ; ChEBI/OLS https://www.e
 
 ## Rede farmacológica v3.0
 `docs/rede.html` usa `data/pharmacology-network.json` gerado em cada build pelo script `scripts/build_network.py`, a partir do snapshot e `data/pharmacology-curated.json`. Mecanismos curatoriais e medidas ChEMBL são camadas distintas. pX somente para Ki/Kd/IC50/EC50 exatos, positivos e sem comentário de validade; não há pontuação clínica. A ausência de exposição livre ou eficácia intrínseca é explícita. O catálogo histórico permanece intacto. O cron original diário permanece inalterado.
+
+## Exposição e tempo v4.0
+`docs/pkpd.html` contém cenários independentes de decaimento terminal ou séries de concentração interpoladas. C livre = fu × C total. A razão C livre/X não é ocupação. Kd e Hill são hipóteses separadas, com parâmetros explícitos. `docs/data/pkpd-profiles.json` registra fontes por parâmetro; não há C0/Emax preenchidos automaticamente. Metabólitos não herdam parâmetros. Metadados de ensaio ChEMBL são gerados em lotes durante o build, com ausência explícita. Testes Node e smoke test de carregamento em navegador no workflow existente; cron inalterado.

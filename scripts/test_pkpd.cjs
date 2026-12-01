@@ -1,0 +1,10 @@
+"use strict";
+const A=require("node:assert/strict"), P=require("../docs/pkpd-engine.js");
+const near=(a,b)=>A.ok(Math.abs(a-b)<1e-9, a+" != "+b);
+near(P.toNM(314.469,"ng/mL",314.469),1000);near(P.toNM(1,"µM",1),1000);
+near(P.terminal(100,10,10),50);near(P.terminal(100,0,10),100);near(P.free(100,.15),15);
+near(P.ratio(10,5),2);near(P.occupancy(10,10),.5);near(P.hill(10,10,80,1),40);near(P.hill(0,10,80,1),0);near(P.hill(10,10,-80,2),-40);
+const a=P.parsePoints("0;100\n10;50\n20;25");near(P.interpolate(a,5),75);A.equal(P.interpolate(a,21),null);
+A.deepEqual(P.envelope(100,0,.1,.2,5,10),[10,20]);near(P.envelope(100,10,.1,.2,5,10)[0],2.5);near(P.envelope(100,10,.1,.2,5,10)[1],10);
+for(const f of [()=>P.free(100,1.1),()=>P.terminal(100,1,0),()=>P.toNM(1,"mg",1),()=>P.parsePoints("1;5\n0;2"),()=>P.parsePoints("0;NaN\n1;2"),()=>P.ratio(1,0),()=>P.envelope(100,1,.5,.2,1,2)])A.throws(f);
+console.log("PK/PD: testes de conversão, decaimento, fração livre, interpolação, Hill, ocupação e limites aprovados");

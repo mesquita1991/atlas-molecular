@@ -1,0 +1,244 @@
+{
+  "schema_version": "4.0",
+  "review_date": "2026-12-01",
+  "molecules": [
+    {
+      "ab": "TRZ",
+      "name": "Trazodona",
+      "inchikey": "PHLBKPHSAVXXEF-UHFFFAOYSA-N",
+      "mw": 371.872,
+      "fu": {
+        "lo": 0.05,
+        "hi": 0.11,
+        "unit": "fração",
+        "context": "89–95% ligado in vitro em concentrações terapêuticas humanas.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=525bca86-54a1-4ae3-bce5-9082e41e513a",
+        "kind": "intervalo"
+      },
+      "metabolites": [
+        {
+          "name": "mCPP",
+          "activity": "Ativo; exposição e atividade por alvo não quantificadas aqui.",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=525bca86-54a1-4ae3-bce5-9082e41e513a",
+          "exposure": null,
+          "fu": null,
+          "halfLife": null,
+          "emax": null
+        }
+      ]
+    },
+    {
+      "ab": "BUP",
+      "name": "Bupropiona",
+      "inchikey": "SNPPWIUOZRMYNY-UHFFFAOYSA-N",
+      "mw": 239.746,
+      "fu": {
+        "lo": 0.16,
+        "hi": 0.16,
+        "unit": "fração",
+        "context": "Ligação in vitro a proteínas plasmáticas humanas de aproximadamente 84%.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e4100232-a25d-4468-9057-af7e66205154",
+        "kind": "aproximado"
+      },
+      "halfLife": {
+        "lo": 21,
+        "hi": 21,
+        "unit": "h",
+        "context": "Média de eliminação após administração crônica oral, DP 9 h; não é intervalo individual.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e4100232-a25d-4468-9057-af7e66205154",
+        "kind": "média"
+      },
+      "metabolites": [
+        {
+          "name": "Hidroxibupropiona",
+          "activity": "Ativa; t½ descrita de cerca de 20 ± 5 h, exposição independente necessária.",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e4100232-a25d-4468-9057-af7e66205154",
+          "exposure": null,
+          "fu": null,
+          "halfLife": null,
+          "emax": null
+        },
+        {
+          "name": "Treoidrobupropiona",
+          "activity": "Metabólito ativo; sem curva individual neste catálogo.",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e4100232-a25d-4468-9057-af7e66205154",
+          "exposure": null,
+          "fu": null,
+          "halfLife": null,
+          "emax": null
+        },
+        {
+          "name": "Eritroidrobupropiona",
+          "activity": "Metabólito ativo; sem curva individual neste catálogo.",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e4100232-a25d-4468-9057-af7e66205154",
+          "exposure": null,
+          "fu": null,
+          "halfLife": null,
+          "emax": null
+        }
+      ]
+    },
+    {
+      "ab": "MIR",
+      "name": "Mirtazapina",
+      "inchikey": "RONZAEMNMFQXRA-UHFFFAOYSA-N",
+      "mw": 265.36,
+      "fu": {
+        "lo": 0.15,
+        "hi": 0.15,
+        "unit": "fração",
+        "context": "Ligação plasmática aproximada 85% entre 0,01 e 10 µg/mL.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=500dbfbe-2a00-496d-9e44-6e59d2c68ea2",
+        "kind": "aproximado"
+      },
+      "halfLife": {
+        "lo": 20,
+        "hi": 40,
+        "unit": "h",
+        "context": "Eliminação após comprimido oral.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=500dbfbe-2a00-496d-9e44-6e59d2c68ea2",
+        "kind": "intervalo"
+      }
+    },
+    {
+      "ab": "CLO",
+      "name": "Clonidina",
+      "inchikey": "GJSURZIOUXUGAL-UHFFFAOYSA-N",
+      "mw": 230.098,
+      "fu": {
+        "lo": 0.6,
+        "hi": 0.8,
+        "unit": "fração",
+        "context": "Ligação in vitro de 20–40%; fonte de formulação injetável.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ada02f1f-ae78-4435-879e-492ae862d504",
+        "kind": "intervalo"
+      },
+      "halfLife": {
+        "lo": 12,
+        "hi": 16,
+        "unit": "h",
+        "context": "Fase de eliminação após administração IV; não modela absorção oral ou transdérmica.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61b56917-1442-4068-86d8-0e5a5a59e612",
+        "kind": "intervalo"
+      }
+    },
+    {
+      "ab": "CAF",
+      "name": "Cafeína",
+      "inchikey": "RYYVLZVUVIJVGH-UHFFFAOYSA-N",
+      "mw": 194.194,
+      "fu": {
+        "lo": 0.65,
+        "hi": 0.9,
+        "unit": "fração",
+        "context": "Literatura compilada: ligação de 10–35% em estudos in vivo/in vitro; não representa intervalo individual.",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK507027/",
+        "kind": "intervalo"
+      }
+    },
+    {
+      "ab": "THC",
+      "name": "Δ9-THC",
+      "inchikey": "CYQFCXCEBYINGO-IAGOWNOFSA-N",
+      "mw": 314.469,
+      "fu": {
+        "lo": 0.03,
+        "hi": 0.03,
+        "unit": "fração",
+        "context": "Ligação plasmática aproximada 97% do dronabinol e metabólitos; não extrapolar para outras vias.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=66f36fe0-9808-4b73-a99a-794d86ff0c1c",
+        "kind": "aproximado"
+      },
+      "halfLife": {
+        "lo": 25,
+        "hi": 36,
+        "unit": "h",
+        "context": "Fase terminal do dronabinol oral; fase inicial ~4 h, não usar para pico.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=66f36fe0-9808-4b73-a99a-794d86ff0c1c",
+        "kind": "intervalo"
+      },
+      "metabolites": [
+        {
+          "name": "11-OH-THC",
+          "activity": "Ativo; concentração e afinidade precisam ser determinadas separadamente.",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=66f36fe0-9808-4b73-a99a-794d86ff0c1c",
+          "exposure": null,
+          "fu": null,
+          "halfLife": null,
+          "emax": null
+        }
+      ]
+    },
+    {
+      "ab": "CBD",
+      "name": "Canabidiol",
+      "inchikey": "QHMBSVQNZZTUGM-ZWKOTPCHSA-N",
+      "mw": 314.469,
+      "fu": {
+        "lo": null,
+        "hi": 0.06,
+        "unit": "fração",
+        "context": "Ligação >94% in vitro; fu <0,06, limite superior exclusivo. Valor inferior desconhecido.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bf27097-4870-43fb-94f0-f3d0871d1eec",
+        "kind": "limite superior exclusivo"
+      },
+      "halfLife": {
+        "lo": 56,
+        "hi": 61,
+        "unit": "h",
+        "context": "Fase plasmática após 7 dias de administração oral repetida em voluntários saudáveis.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bf27097-4870-43fb-94f0-f3d0871d1eec",
+        "kind": "intervalo"
+      },
+      "metabolites": [
+        {
+          "name": "7-OH-CBD",
+          "activity": "Ativo; AUC após administração repetida 38% menor que a do CBD, sem inferência de C livre.",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bf27097-4870-43fb-94f0-f3d0871d1eec",
+          "exposure": null,
+          "fu": null,
+          "halfLife": null,
+          "emax": null
+        }
+      ]
+    },
+    {
+      "ab": "CAP",
+      "name": "Capsaicina",
+      "inchikey": "YKPUWZUDDOIDPM-SOFGYWHQSA-N",
+      "mw": 305.418,
+      "note": "Aplicação tópica: concentração plasmática não representa a concentração no nociceptor. Sem parâmetros quantitativos comparáveis selecionados."
+    },
+    {
+      "ab": "PEA",
+      "name": "Palmitoiletanolamida",
+      "inchikey": "HXYVTAGFYLMHSO-UHFFFAOYSA-N",
+      "mw": 299.499,
+      "note": "Lipídio endógeno; exposição basal, formulação e metabolismo exigem caracterização específica."
+    },
+    {
+      "ab": "NAC",
+      "name": "N-acetilcisteína",
+      "inchikey": "PWKSKIMOESPYIA-BYPYZUCNSA-N",
+      "mw": 163.198,
+      "fu": {
+        "lo": 0.13,
+        "hi": 0.34,
+        "unit": "fração",
+        "context": "Ligação 66–87% descrita na bula IV; formas químicas e analito total não equivalem necessariamente à NAC livre reduzida.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=277963a0-8ab2-4305-a688-28e47e87c584",
+        "kind": "intervalo"
+      },
+      "halfLife": {
+        "lo": 5.6,
+        "hi": 5.6,
+        "unit": "h",
+        "context": "Média terminal após dose IV; concentração total, decaimento poliexponencial. Não extrapolar para oral.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=277963a0-8ab2-4305-a688-28e47e87c584",
+        "kind": "média"
+      },
+      "note": "Concentração total de acetilcisteína e espécies reduzidas/livres não são automaticamente equivalentes."
+    }
+  ],
+  "limitations": "Valores de referência, não estimativas individuais. Sem C0, Emax ou concentração de metabólitos inventados. Limites de fu não são intervalos de confiança."
+}
