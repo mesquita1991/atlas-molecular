@@ -14,3 +14,6 @@ GET data/snapshot.json, versão 2.0, chave InChIKey; esquema em data/schema.json
 
 ## Fontes e uso
 PubChem https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest ; ChEBI/OLS https://www.ebi.ac.uk/ols4 ; ChEMBL https://chembl.gitbook.io/chembl-interface-documentation/web-services/chembl-data-web-services ; IUPHAR/BPS https://www.guidetopharmacology.org/webServices.jsp . Respeitar atribuição e licenças originais (IUPHAR ODbL e CC BY-SA 4.0). O catálogo não constitui validação clínica de interações. 
+
+## Rede farmacológica v3.0
+`docs/rede.html` usa `data/pharmacology-network.json` gerado em cada build pelo script `scripts/build_network.py`, a partir do snapshot e `data/pharmacology-curated.json`. Mecanismos curatoriais e medidas ChEMBL são camadas distintas. pX somente para Ki/Kd/IC50/EC50 exatos, positivos e sem comentário de validade; não há pontuação clínica. A ausência de exposição livre ou eficácia intrínseca é explícita. O catálogo histórico permanece intacto. O cron original diário permanece inalterado.

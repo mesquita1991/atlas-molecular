@@ -1,0 +1,547 @@
+{
+  "schema_version": "3.0",
+  "curated": [
+    {
+      "id": "cur-001",
+      "inchikey": "PHLBKPHSAVXXEF-UHFFFAOYSA-N",
+      "ab": "TRZ",
+      "target": "5-HT2 (família)",
+      "direction": "inibição",
+      "mechanism": "antagonismo",
+      "intrinsic_efficacy": null,
+      "evidence_level": "regulatória",
+      "consequence": {
+        "classification": "indeterminada",
+        "description": "Bula: antagonismo 5-HT2; não atribui potência/subtipo específico."
+      },
+      "provenance": {
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2863317d-657b-4dc6-81fb-b7158ea03498",
+        "source_type": "bula regulatória",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    },
+    {
+      "id": "cur-002",
+      "inchikey": "PHLBKPHSAVXXEF-UHFFFAOYSA-N",
+      "ab": "TRZ",
+      "target": "SERT",
+      "direction": "inibição",
+      "mechanism": "inibição de transporte",
+      "intrinsic_efficacy": null,
+      "evidence_level": "regulatória",
+      "consequence": {
+        "classification": "indeterminada",
+        "description": "Inibição da recaptação de serotonina; contribuição causal ao efeito antidepressivo incerta."
+      },
+      "provenance": {
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2863317d-657b-4dc6-81fb-b7158ea03498",
+        "source_type": "bula regulatória",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    },
+    {
+      "id": "cur-003",
+      "inchikey": "PHLBKPHSAVXXEF-UHFFFAOYSA-N",
+      "ab": "TRZ",
+      "target": "α1-adrenérgico",
+      "direction": "inibição",
+      "mechanism": "antagonismo",
+      "intrinsic_efficacy": null,
+      "evidence_level": "regulatória",
+      "consequence": {
+        "classification": "adversa",
+        "description": "Pode contribuir para hipotensão postural."
+      },
+      "provenance": {
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2863317d-657b-4dc6-81fb-b7158ea03498",
+        "source_type": "bula regulatória",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    },
+    {
+      "id": "cur-004",
+      "inchikey": "SNPPWIUOZRMYNY-UHFFFAOYSA-N",
+      "ab": "BUP",
+      "target": "NET",
+      "direction": "inibição",
+      "mechanism": "inibição de transporte",
+      "intrinsic_efficacy": null,
+      "evidence_level": "regulatória",
+      "consequence": {
+        "classification": "indeterminada",
+        "description": "Inibição relativamente fraca da recaptação de noradrenalina; mecanismo antidepressivo não estabelecido."
+      },
+      "provenance": {
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b303a0ad-5971-44ab-937c-bcf3ff650358",
+        "source_type": "bula regulatória",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    },
+    {
+      "id": "cur-005",
+      "inchikey": "SNPPWIUOZRMYNY-UHFFFAOYSA-N",
+      "ab": "BUP",
+      "target": "DAT",
+      "direction": "inibição",
+      "mechanism": "inibição de transporte",
+      "intrinsic_efficacy": null,
+      "evidence_level": "regulatória",
+      "consequence": {
+        "classification": "indeterminada",
+        "description": "Inibição relativamente fraca da recaptação de dopamina."
+      },
+      "provenance": {
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b303a0ad-5971-44ab-937c-bcf3ff650358",
+        "source_type": "bula regulatória",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    },
+    {
+      "id": "cur-006",
+      "inchikey": "RONZAEMNMFQXRA-UHFFFAOYSA-N",
+      "ab": "MIR",
+      "target": "α2-adrenérgico",
+      "direction": "inibição",
+      "mechanism": "antagonismo",
+      "intrinsic_efficacy": null,
+      "evidence_level": "pré-clínica (bula)",
+      "consequence": {
+        "classification": "indeterminada",
+        "description": "Antagonismo de auto/heterorreceptores inibitórios; efeito a jusante distinto."
+      },
+      "provenance": {
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887",
+        "source_type": "bula regulatória",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    },
+    {
+      "id": "cur-007",
+      "inchikey": "RONZAEMNMFQXRA-UHFFFAOYSA-N",
+      "ab": "MIR",
+      "target": "5-HT2 (família)",
+      "direction": "inibição",
+      "mechanism": "antagonismo",
+      "intrinsic_efficacy": null,
+      "evidence_level": "pré-clínica (bula)",
+      "consequence": {
+        "classification": "indeterminada",
+        "description": "Antagonismo 5-HT2; subtipos não atribuídos sem evidência específica."
+      },
+      "provenance": {
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887",
+        "source_type": "bula regulatória",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    },
+    {
+      "id": "cur-008",
+      "inchikey": "RONZAEMNMFQXRA-UHFFFAOYSA-N",
+      "ab": "MIR",
+      "target": "5-HT3",
+      "direction": "inibição",
+      "mechanism": "antagonismo",
+      "intrinsic_efficacy": null,
+      "evidence_level": "pré-clínica (bula)",
+      "consequence": {
+        "classification": "indeterminada",
+        "description": "Antagonismo receptor, relevância clínica isolada não quantificada."
+      },
+      "provenance": {
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887",
+        "source_type": "bula regulatória",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    },
+    {
+      "id": "cur-009",
+      "inchikey": "RONZAEMNMFQXRA-UHFFFAOYSA-N",
+      "ab": "MIR",
+      "target": "H1",
+      "direction": "inibição",
+      "mechanism": "antagonismo",
+      "intrinsic_efficacy": null,
+      "evidence_level": "regulatória",
+      "consequence": {
+        "classification": "adversa",
+        "description": "Sedação é compatível com antagonismo H1; contribuição individual não estimada."
+      },
+      "provenance": {
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887",
+        "source_type": "bula regulatória",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    },
+    {
+      "id": "cur-010",
+      "inchikey": "GJSURZIOUXUGAL-UHFFFAOYSA-N",
+      "ab": "CLO",
+      "target": "α-adrenérgico central",
+      "direction": "estimulação",
+      "mechanism": "agonismo",
+      "intrinsic_efficacy": null,
+      "evidence_level": "regulatória",
+      "consequence": {
+        "classification": "terapêutica/adversa",
+        "description": "Redução do fluxo simpático, da frequência cardíaca e da pressão arterial."
+      },
+      "provenance": {
+        "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=666e757e-9b43-2e40-e053-2991aa0a59a2&type=display",
+        "source_type": "bula regulatória",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    },
+    {
+      "id": "cur-011",
+      "inchikey": "RYYVLZVUVIJVGH-UHFFFAOYSA-N",
+      "ab": "CAF",
+      "target": "A1",
+      "direction": "inibição",
+      "mechanism": "antagonismo",
+      "intrinsic_efficacy": null,
+      "evidence_level": "revisão mecanística",
+      "consequence": {
+        "classification": "indeterminada",
+        "description": "Antagonismo em doses baixas; resposta depende do contexto."
+      },
+      "provenance": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27915051/",
+        "source_type": "literatura científica",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    },
+    {
+      "id": "cur-012",
+      "inchikey": "RYYVLZVUVIJVGH-UHFFFAOYSA-N",
+      "ab": "CAF",
+      "target": "A2A",
+      "direction": "inibição",
+      "mechanism": "antagonismo",
+      "intrinsic_efficacy": null,
+      "evidence_level": "revisão mecanística",
+      "consequence": {
+        "classification": "indeterminada",
+        "description": "Antagonismo em doses baixas; não equivale a estimativa de vigília individual."
+      },
+      "provenance": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27915051/",
+        "source_type": "literatura científica",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    },
+    {
+      "id": "cur-013",
+      "inchikey": "CYQFCXCEBYINGO-IAGOWNOFSA-N",
+      "ab": "THC",
+      "target": "CB1",
+      "direction": "estimulação",
+      "mechanism": "agonismo",
+      "intrinsic_efficacy": "parcial (dependente do sistema)",
+      "evidence_level": "revisão mecanística",
+      "consequence": {
+        "classification": "indeterminada",
+        "description": "Eficácia depende da densidade e acoplamento do receptor."
+      },
+      "provenance": {
+        "url": "https://bpspubs.onlinelibrary.wiley.com/doi/full/10.1038/sj.bjp.0707442",
+        "source_type": "literatura científica",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    },
+    {
+      "id": "cur-014",
+      "inchikey": "CYQFCXCEBYINGO-IAGOWNOFSA-N",
+      "ab": "THC",
+      "target": "CB2",
+      "direction": "estimulação",
+      "mechanism": "agonismo",
+      "intrinsic_efficacy": "parcial (dependente do sistema)",
+      "evidence_level": "revisão mecanística",
+      "consequence": {
+        "classification": "indeterminada",
+        "description": "Não extrapolar ativação a benefício imunológico clínico."
+      },
+      "provenance": {
+        "url": "https://bpspubs.onlinelibrary.wiley.com/doi/full/10.1038/sj.bjp.0707442",
+        "source_type": "literatura científica",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    },
+    {
+      "id": "cur-015",
+      "inchikey": "QHMBSVQNZZTUGM-ZWKOTPCHSA-N",
+      "ab": "CBD",
+      "target": "CB1",
+      "direction": "inibição",
+      "mechanism": "modulação alostérica negativa",
+      "intrinsic_efficacy": null,
+      "evidence_level": "in vitro",
+      "consequence": {
+        "classification": "indeterminada",
+        "description": "Reduz sinalização de agonistas em sistemas experimentais; não demonstra antagonismo clínico do THC."
+      },
+      "provenance": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26218440/",
+        "source_type": "literatura científica",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    },
+    {
+      "id": "cur-016",
+      "inchikey": "QHMBSVQNZZTUGM-ZWKOTPCHSA-N",
+      "ab": "CBD",
+      "target": "5-HT1A",
+      "direction": "estimulação",
+      "mechanism": "agonismo experimental",
+      "intrinsic_efficacy": null,
+      "evidence_level": "in vitro",
+      "consequence": {
+        "classification": "indeterminada",
+        "description": "Sistema celular com receptor humano clonado; relevância clínica não estabelecida."
+      },
+      "provenance": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16258853/",
+        "source_type": "literatura científica",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    },
+    {
+      "id": "cur-017",
+      "inchikey": "QHMBSVQNZZTUGM-ZWKOTPCHSA-N",
+      "ab": "CBD",
+      "target": "TRPV1",
+      "direction": "estimulação",
+      "mechanism": "ativação experimental",
+      "intrinsic_efficacy": null,
+      "evidence_level": "in vitro",
+      "consequence": {
+        "classification": "indeterminada",
+        "description": "Resposta de cálcio em células que expressam TRPV1 humano."
+      },
+      "provenance": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11606325/",
+        "source_type": "literatura científica",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    },
+    {
+      "id": "cur-018",
+      "inchikey": "YKPUWZUDDOIDPM-SOFGYWHQSA-N",
+      "ab": "CAP",
+      "target": "TRPV1",
+      "direction": "estimulação",
+      "mechanism": "agonismo",
+      "intrinsic_efficacy": null,
+      "evidence_level": "regulatória",
+      "consequence": {
+        "classification": "terapêutica/adversa",
+        "description": "Ativação inicial nociceptiva, seguida de redução funcional de nociceptores no tratamento tópico específico."
+      },
+      "provenance": {
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3ffbbcb0-ad93-4f15-bb38-5da76a71c735",
+        "source_type": "bula regulatória",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    },
+    {
+      "id": "cur-019",
+      "inchikey": "HXYVTAGFYLMHSO-UHFFFAOYSA-N",
+      "ab": "PEA",
+      "target": "PPARα",
+      "direction": "estimulação",
+      "mechanism": "ativação experimental",
+      "intrinsic_efficacy": null,
+      "evidence_level": "in vitro + animal",
+      "consequence": {
+        "classification": "indeterminada",
+        "description": "Ativação de PPARα e mediação de efeito anti-inflamatório em modelos; não demonstra eficácia clínica universal."
+      },
+      "provenance": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15465922/",
+        "source_type": "literatura científica",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    },
+    {
+      "id": "cur-020",
+      "inchikey": "PWKSKIMOESPYIA-BYPYZUCNSA-N",
+      "ab": "NAC",
+      "target": "Síntese de glutationa",
+      "direction": "estimulação",
+      "mechanism": "precursor indireto",
+      "intrinsic_efficacy": null,
+      "evidence_level": "revisão mecanística",
+      "consequence": {
+        "classification": "indeterminada",
+        "description": "Desacetilação a cisteína; suporte à síntese de GSH, não agonismo receptor."
+      },
+      "provenance": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3036554/",
+        "source_type": "literatura científica",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    },
+    {
+      "id": "cur-021",
+      "inchikey": "PWKSKIMOESPYIA-BYPYZUCNSA-N",
+      "ab": "NAC",
+      "target": "Sistema xc−",
+      "direction": "estimulação",
+      "mechanism": "ação indireta via cistina",
+      "intrinsic_efficacy": null,
+      "evidence_level": "revisão mecanística",
+      "consequence": {
+        "classification": "indeterminada",
+        "description": "Modulação da troca cistina/glutamato dependente do contexto; sem afinidade direta atribuída."
+      },
+      "provenance": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10376274/",
+        "source_type": "literatura científica",
+        "reviewed_on": "2026-12-01"
+      },
+      "potency": null,
+      "exposure": null,
+      "temporality": null,
+      "metabolites": null
+    }
+  ],
+  "profiles": {
+    "BUP": {
+      "temporality": {
+        "description": "Hidroxibupropiona: t½ 20 ± 5 h (bula oral; não é t½ do fármaco original).",
+        "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b303a0ad-5971-44ab-937c-bcf3ff650358"
+      },
+      "metabolites": [
+        {
+          "name": "Hidroxibupropiona",
+          "activity": "Ativa",
+          "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b303a0ad-5971-44ab-937c-bcf3ff650358"
+        }
+      ]
+    },
+    "MIR": {
+      "temporality": {
+        "description": "t½ 20–40 h após administração oral; duração clínica não inferida.",
+        "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887"
+      }
+    },
+    "THC": {
+      "temporality": {
+        "description": "Dronabinol oral: t½ inicial ~4 h; terminal 25–36 h. Não extrapolar para inalação.",
+        "source": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adb1801c-0fb5-4e16-b969-1db91230e0b9"
+      },
+      "metabolites": [
+        {
+          "name": "11-OH-THC",
+          "activity": "Ativo",
+          "source": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adb1801c-0fb5-4e16-b969-1db91230e0b9"
+        }
+      ]
+    },
+    "CBD": {
+      "temporality": {
+        "description": "CBD farmacêutico oral: t½ plasmática 56–61 h após 7 dias de administração duas vezes ao dia em voluntários saudáveis.",
+        "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bf27097-4870-43fb-94f0-f3d0871d1eec"
+      },
+      "metabolites": [
+        {
+          "name": "7-OH-CBD",
+          "activity": "Ativo",
+          "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bf27097-4870-43fb-94f0-f3d0871d1eec"
+        }
+      ]
+    },
+    "CAP": {
+      "exposure": {
+        "description": "Qutenza tópico: exposição sistêmica total baixa e transitória; não é concentração livre ou concentração no nociceptor.",
+        "free_concentration": null,
+        "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3ffbbcb0-ad93-4f15-bb38-5da76a71c735"
+      },
+      "temporality": {
+        "description": "Ativação inicial seguida de redução funcional; dependente da formulação tópica.",
+        "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3ffbbcb0-ad93-4f15-bb38-5da76a71c735"
+      }
+    }
+  },
+  "notes": "Curadoria inicial seletiva. Não representa revisão sistemática, nem diagnóstico de interação clínica."
+}
