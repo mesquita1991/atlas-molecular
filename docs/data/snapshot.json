@@ -1,0 +1,187 @@
+{
+  "schema_version": "2.0",
+  "collected_at": null,
+  "notice": "Base inicial v1.0, dados calculados e curadoria anterior; nenhuma consulta remota concluída.",
+  "records": [
+    {
+      "inchikey": "PHLBKPHSAVXXEF-UHFFFAOYSA-N",
+      "name": "Trazodona",
+      "sources": {
+        "PubChem": {
+          "status": "pending"
+        },
+        "ChEBI": {
+          "status": "pending"
+        },
+        "ChEMBL": {
+          "status": "pending"
+        },
+        "IUPHAR": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "inchikey": "SNPPWIUOZRMYNY-UHFFFAOYSA-N",
+      "name": "Bupropiona",
+      "sources": {
+        "PubChem": {
+          "status": "pending"
+        },
+        "ChEBI": {
+          "status": "pending"
+        },
+        "ChEMBL": {
+          "status": "pending"
+        },
+        "IUPHAR": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "inchikey": "RONZAEMNMFQXRA-UHFFFAOYSA-N",
+      "name": "Mirtazapina",
+      "sources": {
+        "PubChem": {
+          "status": "pending"
+        },
+        "ChEBI": {
+          "status": "pending"
+        },
+        "ChEMBL": {
+          "status": "pending"
+        },
+        "IUPHAR": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "inchikey": "GJSURZIOUXUGAL-UHFFFAOYSA-N",
+      "name": "Clonidina",
+      "sources": {
+        "PubChem": {
+          "status": "pending"
+        },
+        "ChEBI": {
+          "status": "pending"
+        },
+        "ChEMBL": {
+          "status": "pending"
+        },
+        "IUPHAR": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "inchikey": "RYYVLZVUVIJVGH-UHFFFAOYSA-N",
+      "name": "Cafeína",
+      "sources": {
+        "PubChem": {
+          "status": "pending"
+        },
+        "ChEBI": {
+          "status": "pending"
+        },
+        "ChEMBL": {
+          "status": "pending"
+        },
+        "IUPHAR": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "inchikey": "CYQFCXCEBYINGO-IAGOWNOFSA-N",
+      "name": "Δ9-THC",
+      "sources": {
+        "PubChem": {
+          "status": "pending"
+        },
+        "ChEBI": {
+          "status": "pending"
+        },
+        "ChEMBL": {
+          "status": "pending"
+        },
+        "IUPHAR": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "inchikey": "QHMBSVQNZZTUGM-ZWKOTPCHSA-N",
+      "name": "Canabidiol",
+      "sources": {
+        "PubChem": {
+          "status": "pending"
+        },
+        "ChEBI": {
+          "status": "pending"
+        },
+        "ChEMBL": {
+          "status": "pending"
+        },
+        "IUPHAR": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "inchikey": "YKPUWZUDDOIDPM-SOFGYWHQSA-N",
+      "name": "Capsaicina",
+      "sources": {
+        "PubChem": {
+          "status": "pending"
+        },
+        "ChEBI": {
+          "status": "pending"
+        },
+        "ChEMBL": {
+          "status": "pending"
+        },
+        "IUPHAR": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "inchikey": "HXYVTAGFYLMHSO-UHFFFAOYSA-N",
+      "name": "Palmitoiletanolamida",
+      "sources": {
+        "PubChem": {
+          "status": "pending"
+        },
+        "ChEBI": {
+          "status": "pending"
+        },
+        "ChEMBL": {
+          "status": "pending"
+        },
+        "IUPHAR": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "inchikey": "PWKSKIMOESPYIA-BYPYZUCNSA-N",
+      "name": "N-acetilcisteína",
+      "sources": {
+        "PubChem": {
+          "status": "pending"
+        },
+        "ChEBI": {
+          "status": "pending"
+        },
+        "ChEMBL": {
+          "status": "pending"
+        },
+        "IUPHAR": {
+          "status": "pending"
+        }
+      }
+    }
+  ]
+}

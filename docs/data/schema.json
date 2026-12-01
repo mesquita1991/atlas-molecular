@@ -1,0 +1,24 @@
+{
+  "schema_version": "2.0",
+  "primary_key": "inchikey",
+  "snapshot": "snapshot.json",
+  "records": {
+    "inchikey": "full standard InChIKey",
+    "name": "pt-BR display name",
+    "sources": {
+      "status": [
+        "pending",
+        "ok",
+        "not_found",
+        "error",
+        "needs_key",
+        "mismatch"
+      ],
+      "checked_at": "ISO 8601 UTC",
+      "properties": "map of property name to {value,url,retrieved_at,sha256}",
+      "records": "array of {value,url,retrieved_at,sha256}",
+      "last_attempt_status": "when stale data preserved"
+    }
+  },
+  "notes": "InteraCann should read static JSON by exact key; do not treat status ok as clinical validation."
+}
