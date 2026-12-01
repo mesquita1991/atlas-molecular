@@ -16,25 +16,27 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
+      - name: Verificar sintaxe Python
+        run: python3 -m py_compile scripts/collect.py scripts/validate.py
       - name: Coleta independente de visitantes
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' || contains(github.event.head_commit.message, '[refresh-data]')
         env:
           GTP_API_KEY: ${{ secrets.GTP_API_KEY }}
         run: python3 scripts/collect.py
       - name: Validar identidade e snapshot
         run: python3 scripts/validate.py
       - name: Versionar snapshot
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' || contains(github.event.head_commit.message, '[refresh-data]')
         run: |
           git config user.name "atlas-molecular[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/data/snapshot.json
           if ! git diff --cached --quiet; then git commit -m "data: atualizar snapshot científico"; git push; fi
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: docs
   deploy:
@@ -46,4 +48,4 @@ jobs:
     steps:
       - name: Publicar
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5.0.1

@@ -42,21 +42,58 @@ def contains_exact(obj,key):
     if isinstance(obj,list):return any(contains_exact(v,key) for v in obj)
     return isinstance(obj,str) and obj.strip().removeprefix("InChIKey=")==key
 def chebi(d):
-    base="https://www.ebi.ac.uk/ols4/api"
-    r=get(base+"/search",{"q":d["inchikey"],"ontology":"chebi","rows":20})
-    hits=(r[0] or {}).get("response",{}).get("docs",[])
-    for hit in hits:
-        iri=hit.get("iri")
-        if not iri:continue
-        t=get(base+"/ontologies/chebi/terms",{"iri":iri})
-        for term in (t[0] or {}).get("_embedded",{}).get("terms",[]):
-            if not contains_exact(term.get("annotation",{}),d["inchikey"]):continue
-            p={k:prop(term[k],t) for k in ["obo_id","label","description","synonyms","annotation"] if term.get(k)}
-            parents=get(base+"/ontologies/chebi/terms/"+quote(quote(iri,safe=""),safe="")+"/parents",{"size":100})
-            pp=[{"id":a.get("obo_id"),"label":a.get("label")} for a in (parents[0] or {}).get("_embedded",{}).get("terms",[])]
-            if pp:p["direct_parents"]=prop(pp,parents)
-            return result("ok",properties=p)
-    return result("not_found","Busca OLS4 por InChIKey sem anotação exata confirmada; não implica ausência na ontologia.")
+    # Candidate discovery is separate from identity confirmation.
+    base="https://www.ebi.ac.uk/chebi/backend/api/public"
+    ols="https://www.ebi.ac.uk/ols4/api"
+    aliases={"TRZ":"trazodone","BUP":"bupropion","MIR":"mirtazapine","CLO":"clonidine","CAF":"caffeine","THC":"dronabinol","CBD":"cannabidiol","CAP":"capsaicin","PEA":"palmitoylethanolamide","NAC":"N-acetyl-L-cysteine"}
+    name=aliases.get(d["ab"],d["name"])
+    ids=[]; failures=[]
+    def add(obj):
+        if isinstance(obj,dict):
+            for k,v in obj.items():
+                if k.lower().replace("_","") in {"id","chebiid","obo id","oboid","shortform"} and isinstance(v,(str,int)):
+                    m=re.fullmatch(r"(?:CHEBI[:_])?(\d+)",str(v),re.I)
+                    if m and m[1] not in ids:ids.append(m[1])
+                elif isinstance(v,(dict,list)):add(v)
+        elif isinstance(obj,list):
+            for v in obj:add(v)
+        elif isinstance(obj,str):
+            for m in re.finditer(r"\bCHEBI[:_](\d+)\b",obj,re.I):
+                if m[1] not in ids:ids.append(m[1])
+    def query(url,params=None):
+        try:return get(url,params)
+        except (HTTPError,OSError,ValueError) as e:
+            failures.append(type(e).__name__);return None
+    # PubChem cross-references and official ChEBI search; names are only candidates.
+    x=query("https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/inchikey/"+d["inchikey"]+"/synonyms/JSON")
+    if x:
+        for row in (x[0] or {}).get("InformationList",{}).get("Information",[]):
+            for synonym in row.get("Synonym",[]):
+                if re.fullmatch(r"CHEBI[:_]\d+",synonym,re.I):add(synonym)
+    x=query(base+"/es_search/",{"term":d["inchikey"],"page":1,"size":10})
+    if x:add(x[0])
+    if not ids:
+        x=query(base+"/es_search/",{"term":name,"page":1,"size":10})
+        if x:add(x[0])
+    if not ids:
+        x=query(ols+"/search",{"q":name,"ontology":"chebi","rows":10})
+        if x:add((x[0] or {}).get("response",{}).get("docs",[]))
+    # Require the full InChIKey in a named structural field, not a synonym or a cross-reference.
+    def exact_structure(obj):
+        if isinstance(obj,dict):
+            for k,v in obj.items():
+                if k.lower().replace("_","").replace("-","") in {"inchikey","standardinchikey"} and contains_exact(v,d["inchikey"]):return True
+                if k.lower() not in {"synonyms","database_links","cross_references","xrefs","relationships"} and isinstance(v,(dict,list)) and exact_structure(v):return True
+        elif isinstance(obj,list):return any(exact_structure(v) for v in obj)
+        return False
+    for ident in ids[:12]:
+        t=query(base+"/compound/"+ident+"/")
+        if not t or not isinstance(t[0],dict) or not exact_structure(t[0]):continue
+        p={"chebi_id":prop("CHEBI:"+ident,t),"compound":prop(t[0],t),"matched_inchikey":prop(d["inchikey"],t)}
+        parents=query(base+"/ontology/parents/"+ident+"/")
+        if parents and parents[0] is not None:p["direct_parents"]=prop(parents[0],parents)
+        return result("ok","Identidade estrutural confirmada pela API ChEBI 2.0.",p)
+    return result("error" if failures else "not_found","ChEBI 2.0: "+str(len(ids))+" candidatos; nenhum InChIKey integral confirmado."+(" Falhas parciais: "+", ".join(sorted(set(failures))) if failures else ""))
 def chembl(d):
     base="https://www.ebi.ac.uk/chembl/api/data"
     r=get(base+"/molecule.json",{"molecule_structures__standard_inchi_key":d["inchikey"],"limit":100})
@@ -102,5 +139,9 @@ def run():
             sources[n]=cur;print(d["ab"],n,cur["status"],flush=True);time.sleep(.4)
         out.append({"inchikey":d["inchikey"],"name":d["name"],"sources":sources})
     obj={"schema_version":"2.0","collected_at":now(),"records":out}
+    totals={n:sum(r["sources"][n]["status"]=="ok" for r in out) for n in ("PubChem","ChEBI","ChEMBL","IUPHAR")}
+    print("Confirmed source links:",totals,flush=True)
+    for n,count in totals.items():
+        if count<len(out):print(f"::warning title=Scientific coverage {n}::{count}/{len(out)} identities confirmed",flush=True)
     tmp=P/"snapshot.tmp";tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+"\n");tmp.replace(P/"snapshot.json")
 if __name__=="__main__":run()
