@@ -1,0 +1,24 @@
+{
+  "schema_version": "7.0",
+  "kind": "human_individual",
+  "parent": "Identidade química do precursor",
+  "metabolite": "Identidade química do metabólito",
+  "units": "nmol,L,h,nM",
+  "route": "oral_single",
+  "matrix": "plasma_total",
+  "baseline": "verified_negligible",
+  "rows": [
+    {
+      "publication": "10.xxxx/doi",
+      "subject": "ID pseudônimo publicado",
+      "protocol": "via oral, formulação, população, washout e condições",
+      "source": "URL e tabela/página da publicação",
+      "level": "individual",
+      "t": 1,
+      "dose": 1000,
+      "analyte": "P",
+      "c": 10
+    }
+  ],
+  "notes": "Exemplo de formato apenas: não é dado humano. t em h após dose; dose do precursor em nmol; concentração em nM; P/M. Apenas valores quantificados positivos. Documentar BLQ, exclusões e ausência de sobreposição de coortes antes de importar. Não usar dados pessoais."
+}
