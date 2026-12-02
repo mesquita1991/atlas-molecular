@@ -54,6 +54,12 @@ jobs:
           node scripts/test_mechanistic.cjs
       - name: Testar interações do laboratório em navegador
         run: bash scripts/smoke_mechanistic.sh
+      - name: Validar calibração e identificabilidade
+        run: |
+          node --check docs/calibration.js
+          node scripts/test_calibration.cjs
+      - name: Testar laboratório de calibração em navegador
+        run: bash scripts/smoke_calibration.sh
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

@@ -23,3 +23,6 @@ PubChem https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest ; ChEBI/OLS https://www.e
 
 ## Laboratório mecanístico v5.0
 `docs/mechanistic.html`: duas entidades parentais e dois metabólitos fictícios, administração repetida, distribuição central/periférica, metabolismo saturável com competição opcional, compartimento de efeito, ocupação competitiva de sítio único e resposta relativa idealizada. Não calibrado para medicamentos reais. Sensibilidade reproduzível por semente, balanço molar, testes Node e navegador obrigatórios antes do deploy. Não substitui dados clínicos, Emax, ou autenticação IUPHAR. Agendamento diário inalterado.
+
+## Calibração empírica v6.0
+`docs/calibration.html`: modelo oral reduzido, mínimos quadrados não ponderados, ajuste condicionado a ka>ke e basal medido, perfil de SSE, comparação externa sem reajuste e exportação local. Piloto humano cafeína: Kakuda2014 (ajuste), Tanaka2014 (teste); transferência insatisfatória. Publicado apenas resumo derivado, pois arquivos FAIRDOM não declaram licença de reuso. Nenhum parâmetro do motor mecanístico v5 foi recalibrado. Dados originais podem ser importados localmente com autorização. Testes matemáticos e navegador obrigatórios; cron diário preservado.

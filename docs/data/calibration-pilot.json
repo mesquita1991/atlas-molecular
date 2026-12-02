@@ -1,0 +1,67 @@
+{
+  "schema_version": "6.0",
+  "analyte": "Cafeína",
+  "status": "exploratory_external_transfer_failed",
+  "model": "1 compartment oral, first-order absorption/elimination, ka>ke, fixed measured baseline, additive unweighted residuals",
+  "calibration": {
+    "study": "Kakuda et al. 2014",
+    "pkdb_id": "PKDB00137",
+    "doi": "https://doi.org/10.1002/jcph.214",
+    "source": "https://fairdomhub.org/data_files/2995",
+    "n": 14,
+    "points": 7,
+    "dose_mg": 150,
+    "window_h": [
+      0,
+      12
+    ]
+  },
+  "external": {
+    "study": "Tanaka et al. 2014",
+    "pkdb_id": "PKDB00136",
+    "source": "https://testing.sysmo-db.org/data_files/593",
+    "context_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8914174/",
+    "n": 4,
+    "points": 9,
+    "dose_mg": 100,
+    "window_h": [
+      0,
+      8
+    ],
+    "note": "Independent publication; baseline observed in external cohort used as conditioning input; arm details and protocol compatibility not fully reconciled."
+  },
+  "params": {
+    "ka": 0.8300477357,
+    "ke": 0.16943929,
+    "vf": 51.47788204,
+    "clf": 8.7223756969,
+    "half": 4.0908291546
+  },
+  "diagnostics": {
+    "jacobian_singular_values": [
+      3.65554063,
+      1.46263937,
+      0.30044251
+    ],
+    "condition_number": 12.1672,
+    "coordinates": "log(ke), log(ka-ke), log(V/F); conditional local Jacobian, not global identification"
+  },
+  "fit": {
+    "rmse": 0.0626771173,
+    "mae": 0.0507821013,
+    "bias": 0.0023821255,
+    "auc_ratio": 1.001763791,
+    "cmax_ratio": 0.9940997661
+  },
+  "test": {
+    "rmse": 1.7188134885,
+    "mae": 1.7117821641,
+    "bias": -1.7117821641,
+    "auc_ratio": 0.4983023658,
+    "cmax_ratio": 0.5388089811
+  },
+  "units": "mg/L; h; mg; AUC ratios on observed time grids",
+  "method": "SciPy least_squares, fit only Kakuda; external dose and measured t0 conditional input, no refit; error metrics exclude t0; trapezoidal AUC and sampled Cmax include t0.",
+  "licensing": "FAIRDOM data files indicate no reuse license. Only derived numerical summary and source links are published; raw observations not redistributed. Import lawfully accessible data locally to reproduce.",
+  "limits": "Aggregate digitized curves, no individual data. No formal external validation claim: protocol differences and digitization error, no uncertainty from individual-level sampling, no DDI/PD calibration."
+}
