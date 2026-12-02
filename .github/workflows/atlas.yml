@@ -48,6 +48,12 @@ jobs:
       - name: Smoke test em navegador
         continue-on-error: true
         run: bash scripts/smoke_pkpd.sh
+      - name: Validar modelo mecanístico
+        run: |
+          node --check docs/mechanistic.js
+          node scripts/test_mechanistic.cjs
+      - name: Testar interações do laboratório em navegador
+        run: bash scripts/smoke_mechanistic.sh
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

@@ -20,3 +20,6 @@ PubChem https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest ; ChEBI/OLS https://www.e
 
 ## Exposição e tempo v4.0
 `docs/pkpd.html` contém cenários independentes de decaimento terminal ou séries de concentração interpoladas. C livre = fu × C total. A razão C livre/X não é ocupação. Kd e Hill são hipóteses separadas, com parâmetros explícitos. `docs/data/pkpd-profiles.json` registra fontes por parâmetro; não há C0/Emax preenchidos automaticamente. Metabólitos não herdam parâmetros. Metadados de ensaio ChEMBL são gerados em lotes durante o build, com ausência explícita. Testes Node e smoke test de carregamento em navegador no workflow existente; cron inalterado.
+
+## Laboratório mecanístico v5.0
+`docs/mechanistic.html`: duas entidades parentais e dois metabólitos fictícios, administração repetida, distribuição central/periférica, metabolismo saturável com competição opcional, compartimento de efeito, ocupação competitiva de sítio único e resposta relativa idealizada. Não calibrado para medicamentos reais. Sensibilidade reproduzível por semente, balanço molar, testes Node e navegador obrigatórios antes do deploy. Não substitui dados clínicos, Emax, ou autenticação IUPHAR. Agendamento diário inalterado.

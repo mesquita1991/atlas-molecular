@@ -1,0 +1,11 @@
+"use strict";
+const A=require("node:assert/strict"), M=require("../docs/mechanistic-engine.js");const near=(x,y,t=1e-8)=>A.ok(Math.abs(x-y)<=t,x+" != "+y);
+let r=M.competitive([10,10],[10,10],[1,0]);near(r.free,1/3);near(r.occupancy[0],1/3);near(r.response,1/3);near(r.free+r.occupancy.reduce((s,x)=>s+x,0),1);A.equal(M.competitive([1,1],[null,1],[1,0]).occupancy,null);A.equal(M.competitive([1,1],[1,1],[null,0]).response,null);
+let c=M.example(),v=M.simulate(c);A.ok(v.maxError<1e-7);A.equal(v.input,5100);A.ok(v.points.some(p=>p.cu[2]>0));A.ok(v.points.every(p=>p.cu.every(x=>x>=0)&&p.ce.every(x=>x>=0)));A.ok(v.points.every(p=>Math.abs(p.free+p.occupancy.reduce((s,x)=>s+x,0)-1)<1e-9));
+A.ok(M.enzyme([10,10],c.entities,"shared")[0]<M.enzyme([10,10],c.entities,"independent")[0]);
+let fine=M.simulate(c,{maxStep:.025});for(let i=0;i<4;i++)near(v.points.at(-1).cu[i],fine.points.at(-1).cu[i],.12);
+let z=M.example();for(let i=0;i<2;i++)z.entities[i].dose=0;A.ok(M.simulate(z).points.every(p=>p.cu.every(x=>x===0)));
+let x=M.example();x.horizon=2;x.entities[0].route="iv";x.entities[0].n=1;x.entities[0].q=0;x.entities[0].cl=0;x.entities[0].vmax=0;x.entities[1].dose=0;near(M.simulate(x).points[0].ct[0],100);near(M.simulate(x).points.at(-1).ct[0],100);
+let en=M.ensemble(c,4,.1,123);A.deepEqual(en,M.ensemble(c,4,.1,123));A.ok(en.points.every(p=>p.cu.every(q=>q[0]<=q[1]&&q[1]<=q[2])));
+A.throws(()=>M.simulate({...c,horizon:0}));let bad=M.example();bad.entities[0].fu=2;A.throws(()=>M.simulate(bad));
+console.log("Mechanistic: competition, enzyme competition, mass balance, repeated input, IV, nonnegative states, convergence, uncertainty reproducibility and validation OK");
